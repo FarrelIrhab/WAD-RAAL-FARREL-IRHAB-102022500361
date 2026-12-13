@@ -21,3 +21,7 @@ Route::middleware('auth')->group(function () {
         ->name('meja.destroy')
         ->middleware(RoleMiddleware::class . ':admin');
 });
+
+Route::get('/api/meja', function () {
+    return \App\Models\Meja::all();
+});
